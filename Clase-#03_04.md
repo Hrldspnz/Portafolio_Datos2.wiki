@@ -1,3 +1,5 @@
+## Clase 3
+
 El profesor explica como funciona un C/C++ al ejecutar un programa
 
 Continuando con el tema de memoria, si no se libera memoria queda el espacio ocupado a esto se le llama "Memory leak". El SO se encarga de compactar la memoria, compacta los espacios en blanco. Este es un proceso lento ya que se reasignan los programas.
