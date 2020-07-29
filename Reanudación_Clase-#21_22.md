@@ -4,7 +4,7 @@
 
 No usa una ventana
 
-Posee un diccionario que contine las cadenas de caracteres 
+Posee un diccionario que contiene las cadenas de caracteres 
 
 Se explica como funciona este algoritmo
 
