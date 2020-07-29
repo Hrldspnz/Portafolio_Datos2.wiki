@@ -31,4 +31,9 @@ Cuando un puntero es declarado se asigna memoria dependiendo del tipo de dato. S
 Para asignar un valor apuntado use el operador &.
 
 Para obtener el valor apuntado use el operador *.
+
+
+## Clase 4
+
+Esta clase se sustituye por una conferencia acerca del machine learning 
  
