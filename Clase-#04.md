@@ -1,1 +1,0 @@
-Esta clase se sustituye por una conferencia acerca del machine learning 
