@@ -19,3 +19,6 @@ Su formula es formula f = g + h
 
 Se hace un ejemplo del algoritmo
 
+![](https://github.com/Hrldspnz/Portafolio_Datos2/blob/master/clase%208%20ejemplo.png)
+
+![](https://github.com/Hrldspnz/Portafolio_Datos2/blob/master/clase%208%20ejemplo%202.png)
