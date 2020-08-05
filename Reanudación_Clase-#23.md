@@ -10,8 +10,8 @@ El intervalo se divide en porcentajes iniciando con 20% si el simbolo aparece so
 
 Su formula para calcular los limites inferiores y superiores 
 
-inferior = AI + (AS-AI) * NI
-superior = AI + (AS-AI) * NS
+* inferior = AI + (AS-AI) * NI
+* superior = AI + (AS-AI) * NS
 
 Donde AI = antiguo inferior, AS = antiguo superior, NI = nuevo inferior, NS = nuevo superior
 
